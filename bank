@@ -1,0 +1,24 @@
+public class Encapsulation {
+    public static void main(String[] args) {
+
+        Bank bank = new Bank();
+
+        bank.addCoin();
+        bank.addCoin();
+
+        System.out.println("В копилке: " + bank.countCoins() + " монет");
+    }
+}
+
+
+class Bank {
+    private int coins;
+
+    public void addCoin() {
+        coins++;
+    }
+
+    public int countCoins() {
+        return coins;
+    }
+}
